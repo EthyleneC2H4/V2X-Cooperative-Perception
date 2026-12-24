@@ -1,11 +1,14 @@
-V2X-Cooperative-Perception
-======
+# V2X cooperative perception
 
-This is the official implementation of paper. "When Autonomous Vehicle Meets V2X Cooperative Perception: How Far Are We?".
+This snapshot contains the simulation framework for *When Autonomous Vehicle Meets V2X Cooperative Perception: How Far Are We?* The experiments examine how communication delays and positioning errors affect cooperative driving in simulation.
 
-This repository contains a testing framework for Cooperative-Perception termed `V2X-Cooperative-Perception`, for evaluate the impact of imperfect cooperative perception on safety violations in autonomous driving.
+- **This snapshot** includes [latency](RQ4/rq4_latency.sh) and [positioning noise](RQ4/rq4_noise.sh) experiments alongside the [RQ3 scripts](RQ3/).
+- **Related repositories** · [Upstream paper implementation](https://github.com/meng2180/V2X-Cooperative-Perception) · [Fork tracking the upstream project](https://github.com/EthyleneC2H4/V2XCooperative-Perception)
 
-#### The structure of the repository
+The versions have different experiment scripts. Use the setup instructions and commands from the same checkout.
+
+## Repository layout
+
 ```
 V2X-Cooperative-Perception
 ├── RQ3
